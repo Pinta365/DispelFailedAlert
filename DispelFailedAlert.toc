@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107
 ## Name: DispelFailedAlert
 ## Title: |cff45D388Dispel Failed Alert|r
 ## Notes: Plays an alert when a dispel attempt does not trigger cooldown.
